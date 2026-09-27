@@ -4,7 +4,7 @@ PWE is specified as a set of **RFCs** in [`rfc/`](https://github.com/open1s/qwe/
 
 ## v0.2.0
 
-The v0.2 implementation contract contains the frozen set **RFC-0019 … RFC-0036**, plus later normative additions (RFC-0037 bulk field sweeps, RFC-0038 pooled dynamic entities) and the earlier architecture/spec RFCs (RFC-0001 … RFC-0018).
+The v0.2 implementation contract contains the frozen set **RFC-0019 … RFC-0036**, plus later normative extensions (RFC-0037 bulk field sweeps, RFC-0038 pooled dynamic entities, RFC-0039 constraint joints, RFC-0040 soft bodies) and the earlier architecture/spec RFCs (RFC-0001 … RFC-0018).
 
 **Frozen at v0.2.0:** WIR (0020), EIR (0021), Component ABI (0031), Runtime ABI (0026), Distributed State Machine (0024).
 
@@ -76,6 +76,8 @@ Unless an RFC says otherwise:
 | 0036 | Interchange envelope |
 | 0037 | Bulk field sweeps |
 | 0038 | Pooled dynamic entities |
+| 0039 | Constraint joints |
+| 0040 | Soft bodies |
 
 ## Schema & serialization
 

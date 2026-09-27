@@ -20,7 +20,7 @@ Determinism here is something you can prove: the interpreter is the semantic ora
 | [Examples](Examples) | The showcase demos and what each one demonstrates. |
 | [Determinism](Determinism) | Interpreter ≡ JIT, analytic conformance, snapshots, replay. |
 | [Architecture](Architecture) | Crate layout, the pipeline, the microkernel boundary. |
-| [The Frozen Contract](The-Frozen-Contract) | The 38 RFCs, what is frozen at v0.2, and how to change it. |
+| [The Frozen Contract](The-Frozen-Contract) | The full RFC set — design, frozen v0.2, extensions — and how to change it. |
 | [FAQ](FAQ) | Common questions, honest limits, roadmap. |
 
 ## The one-line pitch
